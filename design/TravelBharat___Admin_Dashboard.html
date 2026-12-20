@@ -1,0 +1,610 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — TravelBharat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b32d67aa9e522e1f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FFF8EE',
+        'on-warm-cream': '#1E2A4A',
+        'cream-soft': '#F7F0E6',
+        'on-cream-soft': '#1E2A4A',
+        'cream-border': '#E8E2D8',
+        'midnight': '#1E2A4A',
+        'on-midnight': '#FFF8EE',
+        'midnight-muted': '#3A4667',
+        'violet': '#5E4B8B',
+        'on-violet': '#FFF8EE',
+        'violet-soft': '#F6EDFF',
+        'on-violet-soft': '#220C4C',
+        'coral': '#F48668',
+        'on-coral': '#1E2A4A',
+        'apricot': '#FFB563',
+        'on-apricot': '#1E2A4A',
+        'apricot-soft': '#FFEEE0',
+        'on-apricot-soft': '#2C1700',
+        'raspberry': '#C05780',
+        'on-raspberry': '#0E0E0E',
+        'raspberry-soft': '#FFECF0',
+        'on-raspberry-soft': '#3E001F',
+        'surface': '#FFF8EE',
+        'on-surface': '#1E2A4A',
+        'surface-container': '#F7F0E6',
+        'on-surface-variant': '#3A4667',
+        'outline': '#E8E2D8',
+        'primary': '#F48668',
+        'on-primary': '#1E2A4A',
+        'secondary': '#5E4B8B',
+        'on-secondary': '#FFF8EE',
+        'accent': '#FFB563',
+        'on-accent': '#1E2A4A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+        'section-mobile': '56px',
+        'page-margin': '80px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-zoom': '450ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-cream text-on-warm-cream font-body antialiased selection:bg-apricot selection:text-on-apricot">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- SIDEBAR -->
+    <aside class="w-full lg:w-64 shrink-0 bg-midnight text-on-midnight flex flex-col justify-between border-r border-apricot/20">
+      <div class="p-lg flex flex-col gap-xl">
+        <!-- Brand -->
+        <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-apricot rounded-sm">
+          <svg class="w-7 h-7 text-apricot transition-transform duration-state-change group-hover:rotate-45" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M16 4 L20 16 L16 28 L12 16 Z" stroke="currentColor" stroke-width="1.2"></path>
+            <path d="M4 16 L16 12 L28 16 L16 20 Z" stroke="currentColor" stroke-width="1.2"></path>
+            <circle cx="16" cy="16" r="2.5" fill="currentColor"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-display text-headline-sm text-warm-cream" data-design-text-token="headline-sm">TravelBharat</span>
+            <span class="font-label text-label-sm uppercase text-apricot" data-design-text-token="label-sm">Editorial Admin</span>
+          </div>
+        </a>
+
+        <!-- Navigation -->
+        <nav aria-label="Admin navigation" class="flex flex-col gap-xs">
+          <a href="#overview" class="flex items-center gap-sm px-md py-sm rounded-sm bg-warm-cream/15 text-warm-cream font-label text-label-lg border-l-2 border-apricot" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px] text-apricot" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="#destinations-table" class="flex items-center gap-sm px-md py-sm rounded-sm text-cream-soft hover:bg-warm-cream/10 hover:text-warm-cream font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+            <span>Destinations</span>
+          </a>
+          <a href="#add-destination" class="flex items-center gap-sm px-md py-sm rounded-sm text-cream-soft hover:bg-warm-cream/10 hover:text-warm-cream font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_circle</span>
+            <span>Add Destination</span>
+          </a>
+          <a href="#categories-panel" class="flex items-center gap-sm px-md py-sm rounded-sm text-cream-soft hover:bg-warm-cream/10 hover:text-warm-cream font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">category</span>
+            <span>Categories</span>
+          </a>
+          <a href="../explore-india/ExploreIndia.html" class="flex items-center gap-sm px-md py-sm rounded-sm text-cream-soft hover:bg-warm-cream/10 hover:text-warm-cream font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">map</span>
+            <span>Atlas Directory</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-lg border-t border-warm-cream/15 flex flex-col gap-sm">
+        <a href="../home-desktop/HomeDesktop.html" class="inline-flex items-center gap-xs font-label text-label-lg text-apricot hover:text-coral transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span data-design-text-token="label-lg">View Live Atlas</span>
+        </a>
+        <p class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">v1.0 · Local State Only</p>
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- SMALL PROTOTYPE BANNER -->
+      <div role="status" class="w-full bg-apricot-soft text-on-apricot-soft border-b border-cream-border px-xl py-sm flex items-center justify-between gap-md">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">info</span>
+          <p class="font-label text-label-lg" data-design-text-token="label-lg">Frontend prototype, no authentication.</p>
+        </div>
+        <span class="font-body text-body-sm text-on-apricot-soft hidden sm:inline" data-design-text-token="body-sm">Changes update the table in memory</span>
+      </div>
+
+      <main id="overview" class="flex-1 p-xl lg:p-2xl flex flex-col gap-2xl max-w-7xl w-full mx-auto">
+
+        <!-- PAGE HEADER -->
+        <header class="flex flex-col sm:flex-row sm:items-end justify-between gap-md">
+          <div class="flex flex-col gap-xs">
+            <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Content Management</span>
+            <h1 class="font-display text-headline-lg text-midnight" data-design-text-token="headline-lg">Atlas Dashboard</h1>
+          </div>
+          <a href="#add-destination" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-sm rounded-full bg-coral text-on-coral font-label text-label-lg transition-colors duration-state-change hover:bg-apricot focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-apricot self-start sm:self-auto">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Add Destination</span>
+          </a>
+        </header>
+
+        <!-- STAT CARDS -->
+        <section aria-label="Atlas statistics" class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+          <!-- Total States -->
+          <div class="rounded-md bg-cream-soft border border-cream-border p-lg flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <span class="font-label text-label-sm uppercase text-midnight-muted" data-design-text-token="label-sm">Total States</span>
+              <span id="stat-states" class="font-display text-display-lg text-midnight tabular-nums" data-design-text-token="display-lg">36</span>
+              <span class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">28 States · 8 Union Territories</span>
+            </div>
+            <div class="w-12 h-12 rounded-full bg-violet-soft text-on-violet-soft flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">map</span>
+            </div>
+          </div>
+
+          <!-- Total Destinations -->
+          <div class="rounded-md bg-cream-soft border border-cream-border p-lg flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <span class="font-label text-label-sm uppercase text-midnight-muted" data-design-text-token="label-sm">Total Destinations</span>
+              <span id="stat-destinations" class="font-display text-display-lg text-midnight tabular-nums" data-design-text-token="display-lg">6</span>
+              <span class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Published editorial guides</span>
+            </div>
+            <div class="w-12 h-12 rounded-full bg-apricot-soft text-on-apricot-soft flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">temple_hindu</span>
+            </div>
+          </div>
+
+          <!-- Categories -->
+          <div class="rounded-md bg-cream-soft border border-cream-border p-lg flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <span class="font-label text-label-sm uppercase text-midnight-muted" data-design-text-token="label-sm">Categories</span>
+              <span id="stat-categories" class="font-display text-display-lg text-midnight tabular-nums" data-design-text-token="display-lg">4</span>
+              <span class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Active experience themes</span>
+            </div>
+            <div class="w-12 h-12 rounded-full bg-raspberry-soft text-on-raspberry-soft flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">category</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- DESTINATION MANAGEMENT TABLE -->
+        <section id="destinations-table" class="rounded-md bg-warm-cream border border-cream-border overflow-hidden shadow-sm">
+          <div class="p-lg border-b border-cream-border bg-cream-soft flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+            <div>
+              <h2 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Destination Management</h2>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Edit or remove published entries across India.</p>
+            </div>
+            <div class="relative w-full sm:w-64">
+              <span class="material-symbols-outlined text-[18px] text-midnight-muted absolute left-md top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input id="table-search" type="search" placeholder="Filter destinations..." oninput="renderTable()" class="w-full pl-2xl pr-md py-sm rounded-full bg-warm-cream border border-cream-border font-body text-body-sm text-midnight placeholder:text-midnight-muted focus:border-coral focus:ring-coral">
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-cream-border bg-cream-soft/60">
+                  <th class="py-md px-lg font-label text-label-sm uppercase text-midnight-muted" data-design-text-token="label-sm">Destination</th>
+                  <th class="py-md px-lg font-label text-label-sm uppercase text-midnight-muted" data-design-text-token="label-sm">State</th>
+                  <th class="py-md px-lg font-label text-label-sm uppercase text-midnight-muted" data-design-text-token="label-sm">Category</th>
+                  <th class="py-md px-lg font-label text-label-sm uppercase text-midnight-muted" data-design-text-token="label-sm">Best Time</th>
+                  <th class="py-md px-lg font-label text-label-sm uppercase text-midnight-muted text-right" data-design-text-token="label-sm">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="destination-tbody" class="divide-y divide-cream-border">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- LOWER SPLIT: ADD DESTINATION FORM + CATEGORY MANAGEMENT PANEL -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+
+          <!-- ADD / EDIT DESTINATION FORM -->
+          <section id="add-destination" class="lg:col-span-8 rounded-md bg-cream-soft border border-cream-border p-xl flex flex-col gap-lg">
+            <div class="flex items-center justify-between border-b border-cream-border pb-md">
+              <div>
+                <h2 id="form-heading" class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Add Destination</h2>
+                <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Create a new editorial entry or load one from the table to edit.</p>
+              </div>
+              <button type="button" id="cancel-edit-btn" hidden onclick="resetForm()" class="font-label text-label-sm text-violet hover:text-coral transition-colors duration-state-change" data-design-text-token="label-sm">
+                Cancel Edit
+              </button>
+            </div>
+
+            <form id="destination-form" onsubmit="handleSaveDestination(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <input type="hidden" id="edit-index" value="-1">
+
+              <div class="flex flex-col gap-xs">
+                <label for="field-name" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">Destination Name</label>
+                <input id="field-name" type="text" required placeholder="e.g. Hampi Ruins" class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="field-state" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">State / Union Territory</label>
+                <input id="field-state" type="text" required placeholder="e.g. Karnataka" class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="field-city" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">City / District</label>
+                <input id="field-city" type="text" required placeholder="e.g. Vijayanagara" class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="field-category" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">Category</label>
+                <select id="field-category" class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+                  <option value="Heritage">Heritage</option>
+                  <option value="Nature">Nature</option>
+                  <option value="Adventure">Adventure</option>
+                  <option value="Spirituality">Spirituality</option>
+                </select>
+              </div>
+
+              <div class="sm:col-span-2 flex flex-col gap-xs">
+                <label for="field-description" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">Description</label>
+                <textarea id="field-description" rows="3" required placeholder="Concise editorial summary for the atlas card..." class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral"></textarea>
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="field-image" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">Image URL</label>
+                <input id="field-image" type="text" placeholder="../../images/dest_hampi.jpg" class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="field-best-time" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">Best Time to Visit</label>
+                <input id="field-best-time" type="text" required placeholder="e.g. Oct – Feb" class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+              </div>
+
+              <div class="sm:col-span-2 flex flex-col gap-xs">
+                <label for="field-map" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">Google Maps Link</label>
+                <input id="field-map" type="url" placeholder="https://maps.google.com/?q=Hampi+Karnataka" class="rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+              </div>
+
+              <div class="sm:col-span-2 flex items-center justify-end gap-md pt-sm">
+                <button type="button" onclick="resetForm()" class="px-lg py-sm rounded-full border border-cream-border bg-warm-cream text-midnight font-label text-label-lg hover:border-midnight transition-colors duration-state-change" data-design-text-token="label-lg">
+                  Clear Form
+                </button>
+                <button type="submit" id="submit-btn" class="inline-flex items-center gap-xs px-xl py-sm rounded-full bg-coral text-on-coral font-label text-label-lg hover:bg-apricot transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+                  <span id="submit-btn-label" data-design-text-token="label-lg">Save Destination</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- CATEGORY MANAGEMENT PANEL -->
+          <section id="categories-panel" class="lg:col-span-4 rounded-md bg-cream-soft border border-cream-border p-xl flex flex-col gap-lg">
+            <div class="border-b border-cream-border pb-md">
+              <h2 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Category Management</h2>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Organize experience themes shown on the atlas.</p>
+            </div>
+
+            <ul id="category-list" class="flex flex-col gap-sm">
+              <!-- Populated by JS -->
+            </ul>
+
+            <form onsubmit="handleAddCategory(event)" class="pt-md border-t border-cream-border flex flex-col gap-sm">
+              <label for="new-category-name" class="font-label text-label-sm text-midnight" data-design-text-token="label-sm">New Category</label>
+              <div class="flex items-center gap-sm">
+                <input id="new-category-name" type="text" required placeholder="e.g. Culinary" class="flex-1 min-w-0 rounded-sm bg-warm-cream border border-cream-border font-body text-body-sm text-midnight focus:border-coral focus:ring-coral">
+                <button type="submit" class="px-md py-sm rounded-full bg-midnight text-on-midnight font-label text-label-sm hover:bg-coral hover:text-on-coral transition-colors duration-state-change shrink-0" data-design-text-token="label-sm">
+                  Add
+                </button>
+              </div>
+            </form>
+          </section>
+
+        </div>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="6e4b2bd0a0d304fa===../../images/dest_hampi.jpg|||190a2f56e6f3d19e===../../images/pop_jaipur.jpg|||7ca3c6a3c40bb8cc===../../images/dest_kerala.jpg|||1c4724aede153f6c===../../images/dest_pangong.jpg|||9130b95b341bfed5===../../images/dest_varanasi.jpg|||b31aec90b7feac1c===../../images/tn_dest_mahabalipuram.jpg|||6e4b2bd0a0d304fa===../../images/dest_hampi.jpg">
+    const destinations = [
+      {
+        name: 'Hampi Ruins',
+        state: 'Karnataka',
+        city: 'Vijayanagara',
+        category: 'Heritage',
+        description: 'Boulder-strewn Vijayanagara temples along the Tungabhadra.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrD4l4LgYQy_g-9DaF7tiUz2JbYOcuWh3mcm9hwUGf-PT9hAkCad7K52V-6hmWMSXVN9TNFjCVM02ulAbHbj8dQU3qi69c7H5aOgn5Rfb23ZdHqNe2k3Kk4Ddd3XsjTKJ4pRKSCQDm6a21Q93PZV-U0ovIPncl9PtxWKYRkY95TkvpljtYaaDlIgurKCnZgxtza_v-XCEYKKLWlZOG5JaMzkS1xUapi6boj0FEZeUTW9UvIo_Q',
+        bestTime: 'Oct – Feb',
+        map: 'https://www.google.com/maps/search/?api=1&query=Hampi+Karnataka'
+      },
+      {
+        name: 'Jaipur',
+        state: 'Rajasthan',
+        city: 'Jaipur',
+        category: 'Heritage',
+        description: 'Terracotta palaces, astronomical observatories, and sandstone forts.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDBCz1Ktw06IFy5vHbVQF2qvjGuvzQaC4l8AWq8VEIDAvAUhyQOt1eomCqGrMR5MaUBrzr32oc2MoVHhIeDF90HDgicG647O1Vh66HzbsKVkXsBYIxxHQprPv05Al7PX1XHljx5tDgQxPsoVPQxiH4fZNxRrz2L_mJ0DZD8X2Jqao3tF7rkiGxe8ZTu7obDOxFOHO48PLtxZaAFr3E7rGK8RvV0We_4mVVaLtkKdAEbo4WkNQ',
+        bestTime: 'Nov – Feb',
+        map: 'https://www.google.com/maps/search/?api=1&query=Jaipur+Rajasthan'
+      },
+      {
+        name: 'Alleppey Backwaters',
+        state: 'Kerala',
+        city: 'Alappuzha',
+        category: 'Nature',
+        description: 'Emerald canals, coconut groves, and wooden kettuvallam houseboats.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrD1CIoQ9XoBWN-faltyj3ATJ3vCnOfwRIh-e6vr5acSgb7LqDRzhBQPQ7eOYGBm27_4uBPN__XlZpf3ZvRBcTtzRAespgFXe_LqyhHf2_EBw4GH94cLu_ky1JHi9JbSlN-SKOfxrIn34nBtP0AKchvgrVHTxaNyC5MtLr8YxH6S7B3YKjao7qP1KnzJ6-3ebInXSzu18B-txGrQkiev7D9hZBmIjjctaAkhey68NRhR39R5OA',
+        bestTime: 'Sep – Mar',
+        map: 'https://www.google.com/maps/search/?api=1&query=Alleppey+Kerala'
+      },
+      {
+        name: 'Pangong Tso',
+        state: 'Ladakh',
+        city: 'Leh',
+        category: 'Adventure',
+        description: 'High-altitude glacial lake shifting from sapphire to deep indigo.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBQ5dRMn3WOkkMFJghEGJbPeOodR7MemLGgfpwL_f0Ub7ZUoI7274u_lc3CoNsOAT07yNoS6t8hjeJNzUguHxAY1g7jpF0iwG-W3RBpgrvvpljV6ro8nysmdcd868KFQ4tBVUS_OVVToZOErzMzPhXn4jC6lotz4pAcY4gv5zEU3PZUNTyt4oqCICH7pEUMjEQSJI8cUThO1MzOLCqYTWE2pmgI1vSV6_lVA0R3zYTUuO8jamQ',
+        bestTime: 'May – Sep',
+        map: 'https://www.google.com/maps/search/?api=1&query=Pangong+Tso+Ladakh'
+      },
+      {
+        name: 'Varanasi Ghats',
+        state: 'Uttar Pradesh',
+        city: 'Varanasi',
+        category: 'Spirituality',
+        description: 'Sandstone riverfront steps illuminated by brass lamps at twilight.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAah6PBRxmOMNFAZo5RkO2uFMFuC86783dZnHGJJsh2ksk8Hk2Sou-AzlYbL3dVx58Rex8rDAdGInfZflnt68qCcbLik6HLWJERVofdu8ZCRto20-zPtyDYqIomFLfa399ZF_yP3UrWVuQSfRk6b2_ALqqmLPmfLCjgnwUvxE3uocEH8pU4Urn99kYseIPKgvif9Kw8Awey_8poopHdLaf7Y9JYptxPhIks_ur7T9m2hhVXt3xmMA',
+        bestTime: 'Oct – Mar',
+        map: 'https://www.google.com/maps/search/?api=1&query=Varanasi+Ghats'
+      },
+      {
+        name: 'Mahabalipuram',
+        state: 'Tamil Nadu',
+        city: 'Chengalpattu',
+        category: 'Heritage',
+        description: 'Seventh-century Pallava shore temples facing the Bay of Bengal.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAub1YHSCQC4103gYX5hICJstnTktpbWiM7tFaBDgxYX_Son1YWRgXHnEU8306uKZmCP01DDBPj6j3JkUpw4zD8ZMntkW99yBnooJ6VfweDTT24iKwq-v4AWlDZUQ8neluS2fKzvNWiWJXrg7Gcd4cYM0naXVcPJyFg9tMb6drFCAbX39LUiOJh29Bva9TCO-bCC1d5Cx769-UUbohbui4Euw8DNWyKya9IkE0RFEQwEN5YyvaEULEaOmdgAqMYbw',
+        bestTime: 'Nov – Feb',
+        map: 'https://www.google.com/maps/search/?api=1&query=Mahabalipuram+Tamil+Nadu'
+      }
+    ];
+
+    const categories = [
+      { name: 'Heritage', badgeClass: 'bg-raspberry-soft text-on-raspberry-soft' },
+      { name: 'Nature', badgeClass: 'bg-apricot-soft text-on-apricot-soft' },
+      { name: 'Adventure', badgeClass: 'bg-violet-soft text-on-violet-soft' },
+      { name: 'Spirituality', badgeClass: 'bg-apricot-soft text-on-apricot-soft' }
+    ];
+
+    function getCategoryBadge(catName) {
+      const found = categories.find(c => c.name === catName);
+      return found ? found.badgeClass : 'bg-violet-soft text-on-violet-soft';
+    }
+
+    function renderTable() {
+      const query = document.getElementById('table-search').value.trim().toLowerCase();
+      const tbody = document.getElementById('destination-tbody');
+      tbody.innerHTML = '';
+
+      destinations.forEach((d, idx) => {
+        if (query && !(`${d.name} ${d.state} ${d.city} ${d.category}`.toLowerCase().includes(query))) return;
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-cream-soft/50 transition-colors duration-state-change';
+        tr.innerHTML = `
+          <td class="py-md px-lg">
+            <div class="flex items-center gap-md">
+              <img src="${d.image}" alt="${d.name}" class="w-11 h-11 rounded-sm object-cover border border-cream-border shrink-0" />
+              <div>
+                <p class="font-label text-label-lg text-midnight" data-design-text-token="label-lg">${d.name}</p>
+                <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">${d.city}</p>
+              </div>
+            </div>
+          </td>
+          <td class="py-md px-lg font-body text-body-sm text-midnight" data-design-text-token="body-sm">${d.state}</td>
+          <td class="py-md px-lg">
+            <span class="inline-flex items-center px-md py-xs rounded-full ${getCategoryBadge(d.category)} font-label text-label-sm" data-design-text-token="label-sm">${d.category}</span>
+          </td>
+          <td class="py-md px-lg font-body text-body-sm text-midnight-muted tabular-nums" data-design-text-token="body-sm">${d.bestTime}</td>
+          <td class="py-md px-lg text-right">
+            <div class="inline-flex items-center gap-sm">
+              <button type="button" onclick="editDestination(${idx})" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-cream-border bg-cream-soft text-midnight font-label text-label-sm hover:border-coral hover:text-coral transition-colors duration-state-change" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+                Edit
+              </button>
+              <button type="button" onclick="deleteDestination(${idx})" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-cream-border bg-warm-cream text-midnight-muted font-label text-label-sm hover:border-raspberry hover:text-on-raspberry-soft hover:bg-raspberry-soft transition-colors duration-state-change" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                Delete
+              </button>
+            </div>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById('stat-destinations').textContent = destinations.length;
+    }
+
+    function renderCategories() {
+      const list = document.getElementById('category-list');
+      const select = document.getElementById('field-category');
+      list.innerHTML = '';
+      select.innerHTML = '';
+
+      categories.forEach((cat, idx) => {
+        const count = destinations.filter(d => d.category === cat.name).length;
+        const li = document.createElement('li');
+        li.className = 'flex items-center justify-between gap-sm p-sm rounded-sm bg-warm-cream border border-cream-border';
+        li.innerHTML = `
+          <div class="flex items-center gap-sm">
+            <span class="inline-flex items-center px-md py-xs rounded-full ${cat.badgeClass} font-label text-label-sm" data-design-text-token="label-sm">${cat.name}</span>
+            <span class="font-body text-body-sm text-midnight-muted tabular-nums" data-design-text-token="body-sm">${count}</span>
+          </div>
+          <button type="button" onclick="deleteCategory(${idx})" aria-label="Remove ${cat.name}" class="p-xs rounded-full text-midnight-muted hover:text-on-raspberry-soft hover:bg-raspberry-soft transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        `;
+        list.appendChild(li);
+
+        const opt = document.createElement('option');
+        opt.value = cat.name;
+        opt.textContent = cat.name;
+        select.appendChild(opt);
+      });
+
+      document.getElementById('stat-categories').textContent = categories.length;
+    }
+
+    function editDestination(idx) {
+      const d = destinations[idx];
+      document.getElementById('edit-index').value = idx;
+      document.getElementById('field-name').value = d.name;
+      document.getElementById('field-state').value = d.state;
+      document.getElementById('field-city').value = d.city;
+      document.getElementById('field-category').value = d.category;
+      document.getElementById('field-description').value = d.description;
+      document.getElementById('field-image').value = d.image;
+      document.getElementById('field-best-time').value = d.bestTime;
+      document.getElementById('field-map').value = d.map;
+
+      document.getElementById('form-heading').textContent = `Edit: ${d.name}`;
+      document.getElementById('submit-btn-label').textContent = 'Update Destination';
+      document.getElementById('cancel-edit-btn').hidden = false;
+      document.getElementById('add-destination').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function deleteDestination(idx) {
+      destinations.splice(idx, 1);
+      renderTable();
+      renderCategories();
+    }
+
+    function resetForm() {
+      document.getElementById('destination-form').reset();
+      document.getElementById('edit-index').value = '-1';
+      document.getElementById('form-heading').textContent = 'Add Destination';
+      document.getElementById('submit-btn-label').textContent = 'Save Destination';
+      document.getElementById('cancel-edit-btn').hidden = true;
+    }
+
+    function handleSaveDestination(e) {
+      e.preventDefault();
+      const idx = parseInt(document.getElementById('edit-index').value, 10);
+      const entry = {
+        name: document.getElementById('field-name').value.trim(),
+        state: document.getElementById('field-state').value.trim(),
+        city: document.getElementById('field-city').value.trim(),
+        category: document.getElementById('field-category').value,
+        description: document.getElementById('field-description').value.trim(),
+        image: document.getElementById('field-image').value.trim() || 'https://lh3.googleusercontent.com/aida/ALJJyrD4l4LgYQy_g-9DaF7tiUz2JbYOcuWh3mcm9hwUGf-PT9hAkCad7K52V-6hmWMSXVN9TNFjCVM02ulAbHbj8dQU3qi69c7H5aOgn5Rfb23ZdHqNe2k3Kk4Ddd3XsjTKJ4pRKSCQDm6a21Q93PZV-U0ovIPncl9PtxWKYRkY95TkvpljtYaaDlIgurKCnZgxtza_v-XCEYKKLWlZOG5JaMzkS1xUapi6boj0FEZeUTW9UvIo_Q',
+        bestTime: document.getElementById('field-best-time').value.trim(),
+        map: document.getElementById('field-map').value.trim() || 'https://maps.google.com'
+      };
+
+      if (idx >= 0) {
+        destinations[idx] = entry;
+      } else {
+        destinations.unshift(entry);
+      }
+
+      resetForm();
+      renderTable();
+      renderCategories();
+    }
+
+    function handleAddCategory(e) {
+      e.preventDefault();
+      const input = document.getElementById('new-category-name');
+      const name = input.value.trim();
+      if (!name || categories.some(c => c.name.toLowerCase() === name.toLowerCase())) return;
+      categories.push({ name, badgeClass: 'bg-violet-soft text-on-violet-soft' });
+      input.value = '';
+      renderCategories();
+    }
+
+    function deleteCategory(idx) {
+      if (categories.length <= 1) return;
+      categories.splice(idx, 1);
+      renderCategories();
+    }
+
+    renderCategories();
+    renderTable();
+  </script>
+
+
+</body></html>

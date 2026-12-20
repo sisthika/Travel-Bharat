@@ -1,0 +1,549 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelBharat — Explore India State by State (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b32d67aa9e522e1f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FFF8EE',
+        'on-warm-cream': '#1E2A4A',
+        'cream-soft': '#F7F0E6',
+        'on-cream-soft': '#1E2A4A',
+        'cream-border': '#E8E2D8',
+        'midnight': '#1E2A4A',
+        'on-midnight': '#FFF8EE',
+        'midnight-muted': '#3A4667',
+        'violet': '#5E4B8B',
+        'on-violet': '#FFF8EE',
+        'violet-soft': '#F6EDFF',
+        'on-violet-soft': '#220C4C',
+        'coral': '#F48668',
+        'on-coral': '#1E2A4A',
+        'apricot': '#FFB563',
+        'on-apricot': '#1E2A4A',
+        'apricot-soft': '#FFEEE0',
+        'on-apricot-soft': '#2C1700',
+        'raspberry': '#C05780',
+        'on-raspberry': '#0E0E0E',
+        'raspberry-soft': '#FFECF0',
+        'on-raspberry-soft': '#3E001F',
+        'surface': '#FFF8EE',
+        'on-surface': '#1E2A4A',
+        'surface-container': '#F7F0E6',
+        'on-surface-variant': '#3A4667',
+        'outline': '#E8E2D8',
+        'primary': '#F48668',
+        'on-primary': '#1E2A4A',
+        'secondary': '#5E4B8B',
+        'on-secondary': '#FFF8EE',
+        'accent': '#FFB563',
+        'on-accent': '#1E2A4A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+        'section-mobile': '56px',
+        'page-margin': '80px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-zoom': '450ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-cream text-on-warm-cream font-body antialiased selection:bg-apricot selection:text-on-apricot">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- HERO + TRANSPARENT NAVIGATION (Mobile) -->
+    <section class="relative w-full min-h-[640px] flex flex-col justify-between overflow-hidden bg-midnight text-on-midnight">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiIPiKpluZY3ZHpJXGfGTOTYkk8r6euo6zBJ6sizK1-b6_8DKz07WaDg8_96nmFqLe4Xtp4GX0P_RZ8LEiuIQbLKg8E9fuwIPGYouJ0P5qwWJSnqaUBSO6ik_b-GUw01VDSS4YPp_jaZlS7QYJSVGxfB2b2GuEXJF5VzTUMNYIDxK6K1D9T2fCTNAo13uGd8d7c5eXi7SuWO1UlBKIv7uzct-7i8lQDlcNPbpa5yv7tIIgO9FUSl8j" alt="The Taj Mahal bathed in golden hour light" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="efa3871e21c1812a===../../images/hero_taj_mahal.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-midnight/85 via-midnight/55 to-midnight/95" aria-hidden="true"></div>
+
+      <!-- Subtle Kolam Pattern -->
+      <svg class="absolute -right-12 top-16 w-64 h-64 text-apricot opacity-15 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 4"></circle>
+        <path d="M100 12 C125 50, 150 75, 188 100 C150 125, 125 150, 100 188 C75 150, 50 125, 12 100 C50 75, 75 50, 100 12 Z" stroke="currentColor" stroke-width="0.9"></path>
+        <circle cx="100" cy="100" r="14" stroke="currentColor" stroke-width="0.9"></circle>
+      </svg>
+
+      <!-- Mobile Header -->
+      <header class="relative z-20 w-full px-page-margin-mobile py-md flex items-center justify-between">
+        <a href="#top" class="flex items-center gap-xs">
+          <svg class="w-6 h-6 text-apricot" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M16 4 L20 16 L16 28 L12 16 Z" stroke="currentColor" stroke-width="1.2"></path>
+            <path d="M4 16 L16 12 L28 16 L16 20 Z" stroke="currentColor" stroke-width="1.2"></path>
+            <circle cx="16" cy="16" r="2.5" fill="currentColor"></circle>
+          </svg>
+          <span class="font-display text-headline-sm text-warm-cream" data-design-text-token="headline-sm">TravelBharat</span>
+        </a>
+
+        <div class="flex items-center gap-sm">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search destinations" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-warm-cream/40 bg-midnight/40 text-warm-cream hover:bg-coral hover:text-on-coral">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+          </button>
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-warm-cream/40 bg-midnight/40 text-warm-cream hover:bg-coral hover:text-on-coral">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Mobile Nav Drawer -->
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="relative z-20 mx-page-margin-mobile p-md rounded-md bg-midnight border border-apricot/40 flex flex-col gap-sm">
+        <a href="#top" class="font-body text-label-lg text-apricot" data-design-text-token="label-lg">Home</a>
+        <a href="#regions" class="font-body text-label-lg text-warm-cream" data-design-text-token="label-lg">Explore India</a>
+        <a href="#featured" class="font-body text-label-lg text-warm-cream" data-design-text-token="label-lg">Destinations</a>
+        <a href="#experiences" class="font-body text-label-lg text-warm-cream" data-design-text-token="label-lg">Experiences</a>
+        <a href="#introduction" class="font-body text-label-lg text-warm-cream" data-design-text-token="label-lg">About</a>
+      </nav>
+
+      <!-- Hero Copy -->
+      <div class="relative z-10 w-full px-page-margin-mobile pb-2xl pt-lg flex flex-col gap-md">
+        <span class="inline-flex items-center self-start px-md py-xs rounded-full bg-midnight/75 border border-apricot/40 text-apricot font-label text-label-sm uppercase" data-design-text-token="label-sm">
+          Digital Atlas of India
+        </span>
+        <h1 class="font-display text-display-xl-mobile text-warm-cream text-balance" data-design-text-token="display-xl-mobile">
+          India is not just a destination. It&#39;s a thousand stories.
+        </h1>
+        <p class="font-body text-body-md text-cream-soft text-pretty" data-design-text-token="body-md">
+          TravelBharat guides you state by state through living heritage, sacred rivers, and quiet landscapes.
+        </p>
+        <div class="flex flex-col gap-sm pt-xs">
+          <a href="#regions" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-xl py-md rounded-full bg-coral text-on-coral font-label text-label-lg hover:bg-apricot transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Explore India</span>
+          </a>
+          <a href="#featured" data-component-id="button-secondary-light" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-xl py-md rounded-full border border-warm-cream text-warm-cream bg-midnight/40 font-label text-label-lg hover:bg-warm-cream hover:text-midnight transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Discover Destinations</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <main class="flex-1">
+
+      <!-- SECTION 1: INTRODUCTION -->
+      <section id="introduction" class="w-full px-page-margin-mobile py-section-mobile flex flex-col gap-xl">
+        <div class="flex flex-col gap-md">
+          <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">
+            State by State Discovery
+          </span>
+          <h2 class="font-headline text-display-lg-mobile text-midnight text-balance" data-design-text-token="display-lg-mobile">
+            A living tapestry woven from stone, monsoon, and memory.
+          </h2>
+          <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">
+            Cross any state border in India and the script on the milestone changes, the spice in the morning tea shifts, and the stone beneath your feet tells an older story.
+          </p>
+        </div>
+
+        <!-- Layered Arch Composition -->
+        <div class="relative flex items-center justify-center py-sm">
+          <div class="w-48 h-64 rounded-t-arch rounded-b-md overflow-hidden border border-cream-border shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0bcnojKXEI73ZeVJAC2rmp3kwvsVtsG5t_wiRkubTEijM6GvfSZgVdallQny4CJiUHStANyc09Dvhgr6Q1O5_TNQl5m-7v7NfV70gQhwE24_5sgGACCDF5Ut0YnANWAQ73hVobGH4JtrjXgdXAMWC1NEOJOheWUg2H28338BBxhhjPVLPOx3zfbPTUIB53EXBhNOnxzhi6p4Qs_QtN5xEXhJcdaEgH80JrTHFXqIPkSTRya4qLC5OrkQQJHWQ" alt="Carved sandstone jharokha archways" class="w-full h-full object-cover" data-stitch-original-src="b2119a6443d4da7e===../../images/intro_jharokha_palace.jpg">
+          </div>
+          <div class="-ml-12 mt-16 w-40 h-52 rounded-t-arch rounded-b-md overflow-hidden border-4 border-warm-cream shadow-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaPa9wU5YrC7byRCFDhJhaN1su6uY-XiG0CE80-B52i4Ich62rny1bU3ZqCFqKh13Hav_mYQs1u3EbrJbcLOIy6eM725xGoLTprga251lfLIi2oephv4IOBa8sNIffrCSphcftKtLPGLwdgSfY5-fz7_2SgmO6E6XvQ1twengmaGVzCBjzvy7OR_HSYuP3CoMNzq4xkdTZqpVvK5zvIOohJDBKS5iueHBOmn_5vXyAy-L8qSXfPwdKOw" alt="Misty tea plantations in Kerala" class="w-full h-full object-cover" data-stitch-original-src="222c7e8447dfdead===../../images/intro_tea_hills.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- Mandala Divider -->
+      <div class="w-full px-page-margin-mobile flex items-center gap-md" aria-hidden="true">
+        <div class="flex-1 h-px bg-cream-border"></div>
+        <svg class="w-8 h-8 text-apricot" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="14" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"></circle>
+          <path d="M20 6 C23 13, 27 17, 34 20 C27 23, 23 27, 20 34 C17 27, 13 23, 6 20 C13 17, 17 13, 20 6 Z" stroke="currentColor" stroke-width="1.2"></path>
+          <circle cx="20" cy="20" r="3" fill="currentColor"></circle>
+        </svg>
+        <div class="flex-1 h-px bg-cream-border"></div>
+      </div>
+
+      <!-- SECTION 2: EXPLORE INDIA BY REGION -->
+      <section id="regions" class="w-full px-page-margin-mobile py-section-mobile flex flex-col gap-lg">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Regional Atlas</span>
+          <h2 class="font-headline text-headline-lg-mobile text-midnight" data-design-text-token="headline-lg-mobile">Explore India by Region</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-md">
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-md rounded-md bg-cream-soft border border-cream-border p-sm hover:border-coral">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8OxMLoYMxMURgaVw7m8hQfK-QTQnkuKAtH-KSLB14MniPajLo-3gQ5TiU47oYSi8_UJA0A_Extimv8O2g9kf34dZ3_4VVjPKlm21jGJeDloa4zFao8JkcMlKO23LFNYiyWoLKuP37d3Kz6BO-aV2yAnV2zm5GtLJcZINnxjQQ6Tk4Hz4rLACkyv0dBC45-kdGd0M5LTHAw4BZfPXM1nhP_cDU7SSZk9PFOc66BiBHkHrRdxU" alt="North India Himalayas" class="w-24 h-20 rounded-sm object-cover shrink-0" data-stitch-original-src="dca4f54b03d6d38f===../../images/region_north.jpg">
+            <div class="flex-1 flex flex-col gap-xs">
+              <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">North</h3>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">8 States &amp; UTs</p>
+            </div>
+            <span class="material-symbols-outlined text-midnight pr-sm" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-md rounded-md bg-cream-soft border border-cream-border p-sm hover:border-coral">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASdbBfWyy7DVq4jMCeSWyxhKcofDLso_XTJ3aH11yT1keIEtOUbcrxBfsU6AXuORryz8ncQVzTd0u3t_Hk8N6cOtkeyYZ9wb2MnBpOt2tq5_QTPuZwF24ndOxOobRf0q5jd7OWoLXdAMDZmUIjF8vPigkrZx270D_kJYKV2Ekz21G1FOt4NFpRWdgLjn2vd6ukwElUKDU4i4efHXsAU4iHZJi5-ebDkF8KcVfRIx_BdXbewiR9" alt="South India temple gopuram" class="w-24 h-20 rounded-sm object-cover shrink-0" data-stitch-original-src="42b3b2f568ac2536===../../images/region_south.jpg">
+            <div class="flex-1 flex flex-col gap-xs">
+              <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">South</h3>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">5 States &amp; UTs</p>
+            </div>
+            <span class="material-symbols-outlined text-midnight pr-sm" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-md rounded-md bg-cream-soft border border-cream-border p-sm hover:border-coral">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDl-806Rn8-aCcz6-bTYqqvG8EHIst3UdZktM00NJ5mNNUbbDEd5R4-Va4hoo5GGf8-r8x36Djy-VtuQozkdW5hdrjXscOYaojIuz-DhgKl3Jd2WaT9pLmrCZY6wmvuLiEifZ-09DNnTPdrVAO5R7-mY7BoqTOhaXlfPwjBxuqNO-xcUqnKkNAIxBVfkjmpiCSaKmyA_M2k--LOb7Evp15VSOaJj9JM1n1IGmf1jv0kXjDtUbg" alt="East India tea gardens" class="w-24 h-20 rounded-sm object-cover shrink-0" data-stitch-original-src="2390bb3a99651100===../../images/region_east.jpg">
+            <div class="flex-1 flex flex-col gap-xs">
+              <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">East</h3>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">4 States</p>
+            </div>
+            <span class="material-symbols-outlined text-midnight pr-sm" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-md rounded-md bg-cream-soft border border-cream-border p-sm hover:border-coral">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaJMwRoPbfSavVeOtACLJp_wt-N5n_nHxsSRdTD8G7z8t666CeZrF7UOcdNRPUzrUd9mObXeG_SJta_jMgzKxxiLaLUyJMhyYAw3lFCzmoNiFFi-qvnkozGZE1MdHyejH7BNQ02s8YvKAPd2THK_5LvJZRdinTp8jKIU21z3gHaKrRHC58h-O70nqknsQMP344oZCXfGd1LY8tVXNqqnswmDtgJgbqCxlZdGHZiIaRXvXSKiI" alt="West India Jaisalmer Fort" class="w-24 h-20 rounded-sm object-cover shrink-0" data-stitch-original-src="c480939e3d4cf7cc===../../images/region_west.jpg">
+            <div class="flex-1 flex flex-col gap-xs">
+              <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">West</h3>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">3 States &amp; UTs</p>
+            </div>
+            <span class="material-symbols-outlined text-midnight pr-sm" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-md rounded-md bg-cream-soft border border-cream-border p-sm hover:border-coral">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5K7KOylKFX0oMPmxYDjo0b-KvdpngSkXMGC8ikReMa6Rgvjyz-Nr8X73JrJyPupflZ1W6RG1dQU2xqv3Afe_J5dYVFYXjQL-Hg2S5hnswzmyS9evK6Rz6Lq0oYwkXaqhW75NeU9pfg6qUymq1YqdHqtSdq_n3ezQDaUZtrkoiTXoQ4CUEL1xPLog0ooeKGpu5BOcnXJ_9S2JfY_VrX7aC-9_Ru61B_S0ZX9s_iEBQ1u5_vx0fyMUV" alt="Central India Khajuraho temples" class="w-24 h-20 rounded-sm object-cover shrink-0" data-stitch-original-src="624b6f480e017458===../../images/region_central.jpg">
+            <div class="flex-1 flex flex-col gap-xs">
+              <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">Central</h3>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">2 States</p>
+            </div>
+            <span class="material-symbols-outlined text-midnight pr-sm" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center gap-md rounded-md bg-cream-soft border border-cream-border p-sm hover:border-coral">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9L2kyX1MZC7KGysRZJVR7M2cjmzCs4SFp8psgXHwmVIrat4EwiCBSpuH3L0EKBKapSe2Ql_IW9w3CMnVY2oe4jFJOqPoJhEhQXjeSjEXbZcf0Tko7UQv1RpLAJagZBH86Hat7jvay18VkPBD1qRGX5I-x93UzvJjfroJ2Lr4mXOcZetF3kzbckJyDh_rRwc-zlWZf5dn4-7t31I_CUxDXHZz8sg0v6qMsr3jg-jVyS0c1YanyHf9yVQ" alt="North-East India Meghalaya waterfalls" class="w-24 h-20 rounded-sm object-cover shrink-0" data-stitch-original-src="096a6782182c5d52===../../images/region_northeast.jpg">
+            <div class="flex-1 flex flex-col gap-xs">
+              <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">North-East</h3>
+              <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">8 States</p>
+            </div>
+            <span class="material-symbols-outlined text-midnight pr-sm" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 3: FEATURED DESTINATIONS (Horizontal Arch Rail) -->
+      <section id="featured" class="w-full bg-cream-soft border-y border-cream-border py-section-mobile">
+        <div class="px-page-margin-mobile mb-lg flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Curated Icons</span>
+          <h2 class="font-headline text-headline-lg-mobile text-midnight" data-design-text-token="headline-lg-mobile">Featured Destinations</h2>
+        </div>
+
+        <div class="flex gap-md overflow-x-auto px-page-margin-mobile pb-sm snap-x">
+          <a href="#popular" class="shrink-0 w-44 snap-start flex flex-col gap-sm">
+            <div class="h-56 w-full rounded-t-arch rounded-b-sm overflow-hidden border border-cream-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiIPiKpluZY3ZHpJXGfGTOTYkk8r6euo6zBJ6sizK1-b6_8DKz07WaDg8_96nmFqLe4Xtp4GX0P_RZ8LEiuIQbLKg8E9fuwIPGYouJ0P5qwWJSnqaUBSO6ik_b-GUw01VDSS4YPp_jaZlS7QYJSVGxfB2b2GuEXJF5VzTUMNYIDxK6K1D9T2fCTNAo13uGd8d7c5eXi7SuWO1UlBKIv7uzct-7i8lQDlcNPbpa5yv7tIIgO9FUSl8j" alt="Taj Mahal" class="w-full h-full object-cover" data-stitch-original-src="efa3871e21c1812a===../../images/hero_taj_mahal.jpg">
+            </div>
+            <span class="inline-block self-start px-sm py-xs rounded-full bg-raspberry-soft text-on-raspberry-soft font-label text-label-sm" data-design-text-token="label-sm">Heritage</span>
+            <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">Taj Mahal</h3>
+            <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Uttar Pradesh</p>
+          </a>
+
+          <a href="#popular" class="shrink-0 w-44 snap-start flex flex-col gap-sm">
+            <div class="h-56 w-full rounded-t-arch rounded-b-sm overflow-hidden border border-cream-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4l4LgYQy_g-9DaF7tiUz2JbYOcuWh3mcm9hwUGf-PT9hAkCad7K52V-6hmWMSXVN9TNFjCVM02ulAbHbj8dQU3qi69c7H5aOgn5Rfb23ZdHqNe2k3Kk4Ddd3XsjTKJ4pRKSCQDm6a21Q93PZV-U0ovIPncl9PtxWKYRkY95TkvpljtYaaDlIgurKCnZgxtza_v-XCEYKKLWlZOG5JaMzkS1xUapi6boj0FEZeUTW9UvIo_Q" alt="Hampi" class="w-full h-full object-cover" data-stitch-original-src="6e4b2bd0a0d304fa===../../images/dest_hampi.jpg">
+            </div>
+            <span class="inline-block self-start px-sm py-xs rounded-full bg-raspberry-soft text-on-raspberry-soft font-label text-label-sm" data-design-text-token="label-sm">Heritage</span>
+            <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">Hampi</h3>
+            <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Karnataka</p>
+          </a>
+
+          <a href="#popular" class="shrink-0 w-44 snap-start flex flex-col gap-sm">
+            <div class="h-56 w-full rounded-t-arch rounded-b-sm overflow-hidden border border-cream-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1CIoQ9XoBWN-faltyj3ATJ3vCnOfwRIh-e6vr5acSgb7LqDRzhBQPQ7eOYGBm27_4uBPN__XlZpf3ZvRBcTtzRAespgFXe_LqyhHf2_EBw4GH94cLu_ky1JHi9JbSlN-SKOfxrIn34nBtP0AKchvgrVHTxaNyC5MtLr8YxH6S7B3YKjao7qP1KnzJ6-3ebInXSzu18B-txGrQkiev7D9hZBmIjjctaAkhey68NRhR39R5OA" alt="Kerala Backwaters" class="w-full h-full object-cover" data-stitch-original-src="7ca3c6a3c40bb8cc===../../images/dest_kerala.jpg">
+            </div>
+            <span class="inline-block self-start px-sm py-xs rounded-full bg-apricot-soft text-on-apricot-soft font-label text-label-sm" data-design-text-token="label-sm">Nature</span>
+            <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">Kerala Backwaters</h3>
+            <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Kerala</p>
+          </a>
+
+          <a href="#popular" class="shrink-0 w-44 snap-start flex flex-col gap-sm">
+            <div class="h-56 w-full rounded-t-arch rounded-b-sm overflow-hidden border border-cream-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAah6PBRxmOMNFAZo5RkO2uFMFuC86783dZnHGJJsh2ksk8Hk2Sou-AzlYbL3dVx58Rex8rDAdGInfZflnt68qCcbLik6HLWJERVofdu8ZCRto20-zPtyDYqIomFLfa399ZF_yP3UrWVuQSfRk6b2_ALqqmLPmfLCjgnwUvxE3uocEH8pU4Urn99kYseIPKgvif9Kw8Awey_8poopHdLaf7Y9JYptxPhIks_ur7T9m2hhVXt3xmMA" alt="Varanasi" class="w-full h-full object-cover" data-stitch-original-src="9130b95b341bfed5===../../images/dest_varanasi.jpg">
+            </div>
+            <span class="inline-block self-start px-sm py-xs rounded-full bg-violet-soft text-on-violet-soft font-label text-label-sm" data-design-text-token="label-sm">Spirituality</span>
+            <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">Varanasi</h3>
+            <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Uttar Pradesh</p>
+          </a>
+
+          <a href="#popular" class="shrink-0 w-44 snap-start flex flex-col gap-sm">
+            <div class="h-56 w-full rounded-t-arch rounded-b-sm overflow-hidden border border-cream-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ5dRMn3WOkkMFJghEGJbPeOodR7MemLGgfpwL_f0Ub7ZUoI7274u_lc3CoNsOAT07yNoS6t8hjeJNzUguHxAY1g7jpF0iwG-W3RBpgrvvpljV6ro8nysmdcd868KFQ4tBVUS_OVVToZOErzMzPhXn4jC6lotz4pAcY4gv5zEU3PZUNTyt4oqCICH7pEUMjEQSJI8cUThO1MzOLCqYTWE2pmgI1vSV6_lVA0R3zYTUuO8jamQ" alt="Pangong Lake" class="w-full h-full object-cover" data-stitch-original-src="1c4724aede153f6c===../../images/dest_pangong.jpg">
+            </div>
+            <span class="inline-block self-start px-sm py-xs rounded-full bg-apricot-soft text-on-apricot-soft font-label text-label-sm" data-design-text-token="label-sm">Adventure</span>
+            <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">Pangong Lake</h3>
+            <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Ladakh</p>
+          </a>
+
+          <a href="#popular" class="shrink-0 w-44 snap-start flex flex-col gap-sm">
+            <div class="h-56 w-full rounded-t-arch rounded-b-sm overflow-hidden border border-cream-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHcQjuR962BekpACmIwz0VaKl6VWWf6xcQSzoj0F8ruQnRH6gY9V-pkd4Cj08n0AFD1lkYYdJJQh2WmHOA_cqohRCUKONHP3GTCARmbpYck7gUvULBcqVcV4mgsIBIiJJdizXmJZ4f_-njfdHFvDbRd43xqyomwSJKvv-3lGonX3iwte91su0RWNdWajrg2ke2PUZsVTo2Rpbio1fVGs2eEIh8E-JZmjrjYIfPEgefFCvanzxuitn6waA" alt="Living Root Bridge" class="w-full h-full object-cover" data-stitch-original-src="1b4c8cdddb70aa08===../../images/dest_root_bridge.jpg">
+            </div>
+            <span class="inline-block self-start px-sm py-xs rounded-full bg-apricot-soft text-on-apricot-soft font-label text-label-sm" data-design-text-token="label-sm">Nature</span>
+            <h3 class="font-headline text-title-md text-midnight" data-design-text-token="title-md">Living Root Bridge</h3>
+            <p class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Meghalaya</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 4: FOUR CATEGORY TILES -->
+      <section id="experiences" class="w-full bg-violet text-on-violet px-page-margin-mobile py-section-mobile flex flex-col gap-lg">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-apricot-soft" data-design-text-token="label-sm">Ways to Travel</span>
+          <h2 class="font-headline text-headline-lg-mobile text-on-violet" data-design-text-token="headline-lg-mobile">Choose your rhythm.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-md">
+          <a href="#popular" class="rounded-md bg-midnight/40 border border-warm-cream/20 overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFd_RspkUn1FVaXO-4J109j7U4bNlTAaEBZTKqZd0MNN1axo8_b_XoYOgpr_dSXcrilFo1fSOwg7TauFubSHk1SQL_JMEdrUyFMJAqELZ-YfpjOAfMlwKlNqOdkOTpDB0zShxgV-1hqxS5RT7rLT8cjps4X43AyLqV31KH1BS7zYSqvFxAPVaGGBmocZeVX_djAoEF-s2vKnHUSMJ5n2KPP_slsoKkLwv3qwPRuGLpLUyN22kP" alt="Heritage" class="w-full h-40 object-cover" data-stitch-original-src="52be73d3182b3be3===../../images/cat_heritage.jpg">
+            <div class="p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-apricot-soft text-[24px]" aria-hidden="true">temple_hindu</span>
+              <h3 class="font-headline text-headline-sm text-on-violet" data-design-text-token="headline-sm">Heritage</h3>
+              <p class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Stepwells, Rajput citadels, and centuries-old temple architecture.</p>
+            </div>
+          </a>
+
+          <a href="#popular" class="rounded-md bg-midnight/40 border border-warm-cream/20 overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmgSrpeWhvtvLICV9Iswa007ixchZDmQzqSb0n_2ErpzbQKu5lz5YQJth3VfW3JfIoewafaBj6M3ublRqdYqLEv02kV4MdR-D-7yh8h1IhHZKDyU4KtEOd3i-_X85ZQqjAInvPIrBUOhnUNyz5Rn7e_NUMBOo_QfQtXinLbA0vke-ZCn9Lyc8iAb64FwedruhxQXMbZPCKVUvM9PMtV4gpbEJgzVSng_cTomglU_xBoes4" alt="Nature" class="w-full h-40 object-cover" data-stitch-original-src="10edbd4e36a408d1===../../images/cat_nature.jpg">
+            <div class="p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-apricot-soft text-[24px]" aria-hidden="true">forest</span>
+              <h3 class="font-headline text-headline-sm text-on-violet" data-design-text-token="headline-sm">Nature</h3>
+              <p class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Alpine valleys, mangrove deltas, and monsoon-fed Western Ghats.</p>
+            </div>
+          </a>
+
+          <a href="#popular" class="rounded-md bg-midnight/40 border border-warm-cream/20 overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrATk-3Ss1_1LZ0HzGznNamhix7mILxhy5Cvaj_HlOLyFhJEtIAAHC9K83AkhvotqJqCRbYrkiMCM3eWyjPiVUjHIRZDmS9jg6QKT0GkR_hFtJ_k0K6ptYyHiDqsOXbLnC9PGxn7H1yfs3cC6qcr2x8ZuobMe2T12sPgb99CUkmK8hJT8y5UoCYQAVlgig_XLq1mi87kIhuVzXgROW4cw110MTnvpvtCsJ2NmE8S4jJyN0Rxik3RZA" alt="Adventure" class="w-full h-40 object-cover" data-stitch-original-src="676e455658592630===../../images/cat_adventure.jpg">
+            <div class="p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-apricot-soft text-[24px]" aria-hidden="true">landscape</span>
+              <h3 class="font-headline text-headline-sm text-on-violet" data-design-text-token="headline-sm">Adventure</h3>
+              <p class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">High-altitude Himalayan passes, desert dunes, and river rapids.</p>
+            </div>
+          </a>
+
+          <a href="#popular" class="rounded-md bg-midnight/40 border border-warm-cream/20 overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDowA6WD8SPuycwfzP2J9LP3yiBcx9zvaNeAvzqPeo0PDefcM_lfelVrWD_xvYfqnxF-yG7kfN0OZlBMoRu-sJ5nq16ESiBkJ7N03qZd_OQI0OJ68UqiqSHIst32Jj403-2NtuKgYmxBBC2QA5trkcqLYdcTe0RqgtGOOYIbggjUDVEEcHkN85D4bFn5ErWW8XkQz5m-4afzw0CSFSA7lDnUtsTTITAcQfB6FTW1yhXPOCB_pvLFo8Za4c" alt="Spirituality" class="w-full h-40 object-cover" data-stitch-original-src="35fad59437bffca0===../../images/cat_spirituality.jpg">
+            <div class="p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-apricot-soft text-[24px]" aria-hidden="true">self_improvement</span>
+              <h3 class="font-headline text-headline-sm text-on-violet" data-design-text-token="headline-sm">Spirituality</h3>
+              <p class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Dawn aarti rituals, sacred sarovars, and quiet monastery courtyards.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 5: POPULAR DESTINATIONS -->
+      <section id="popular" class="w-full px-page-margin-mobile py-section-mobile flex flex-col gap-lg">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Editor&#39;s Picks</span>
+          <h2 class="font-headline text-headline-lg-mobile text-midnight" data-design-text-token="headline-lg-mobile">Popular Destinations</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-md">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-cream-soft border border-cream-border overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBCz1Ktw06IFy5vHbVQF2qvjGuvzQaC4l8AWq8VEIDAvAUhyQOt1eomCqGrMR5MaUBrzr32oc2MoVHhIeDF90HDgicG647O1Vh66HzbsKVkXsBYIxxHQprPv05Al7PX1XHljx5tDgQxPsoVPQxiH4fZNxRrz2L_mJ0DZD8X2Jqao3tF7rkiGxe8ZTu7obDOxFOHO48PLtxZaAFr3E7rGK8RvV0We_4mVVaLtkKdAEbo4WkNQ" alt="Jaipur" class="w-full h-48 object-cover" data-stitch-original-src="190a2f56e6f3d19e===../../images/pop_jaipur.jpg">
+            <div class="p-md flex flex-col gap-sm">
+              <span class="inline-block self-start px-md py-xs rounded-full bg-raspberry-soft text-on-raspberry-soft font-label text-label-sm" data-design-text-token="label-sm">Heritage</span>
+              <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Jaipur, Rajasthan</h3>
+              <a href="#culture" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-cream-soft border border-cream-border overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5CzkyHstyrdH4tPRqz9j-ZZrVoqfuOihiJHvzk0bAAbLTgGJNFyq7ApMaDCEwQAONfPMZwq5vGmDk4BXfPUi_ztVmlum8jIha424pXe07p_15QtxcKA-InmAoJ23L41Fk2aTV1RhQeyesfCIf7ofCE3KM439V3sa2bvSFMN2_Xt1n7qQkDT0yWVK3g27rXA8ym1gXEuUY3qnr8j5HywkCikqh_BoizzFtQYhF9ohJ0w" alt="South Goa" class="w-full h-48 object-cover" data-stitch-original-src="eaed83c23a2b2372===../../images/pop_goa.jpg">
+            <div class="p-md flex flex-col gap-sm">
+              <span class="inline-block self-start px-md py-xs rounded-full bg-apricot-soft text-on-apricot-soft font-label text-label-sm" data-design-text-token="label-sm">Nature</span>
+              <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">South Goa, Goa</h3>
+              <a href="#culture" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-cream-soft border border-cream-border overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxkJjMpMHZ4kPchFVmGJcGCjRloy0FxtL5zhjJ2NimIkjmUeVkWKuCvjp4bZcc4ZutGbaHt2bl0pvPRqOAHTzl45q_28Agic4XnDVXm0mTXWmNvSWTOq21X5z6M2ymxgmFbxT_1TU9NdPREvn7l3mUzGlemD-RKbNcRsy5D5KQnit7MS5FIizmGMbshAefzig5Y3kkfzjmSiIytqBnd6xtqaX5sqXOj7xMcZ5DNGZacC4kuQ" alt="Udaipur" class="w-full h-48 object-cover" data-stitch-original-src="e1e46b921ba5bd27===../../images/pop_udaipur.jpg">
+            <div class="p-md flex flex-col gap-sm">
+              <span class="inline-block self-start px-md py-xs rounded-full bg-raspberry-soft text-on-raspberry-soft font-label text-label-sm" data-design-text-token="label-sm">Heritage</span>
+              <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Udaipur, Rajasthan</h3>
+              <a href="#culture" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-cream-soft border border-cream-border overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrANSb0v8nOplYR0ERqVKdQN8mVQ3HrnpmbSBxupV_3LaC8FG_FIf1CKwbj6U-Vut62GyfwfI4xPFB1YuJ2EeSoqe2KmAObAI5AyxDsEt3gczm0Dau7JZmPKi3J6_tiXWUvR-0NWKL8I-r3Aa3bewtuX7tdORWkc7Y6sb49ncdFTujNz7XsVYDLaJaok9W1LOarGTNe1ZyUrvtXsNf-qwfgO8DfmpEqjw5BMfevDTZiWqKvsMXUfAw" alt="Rishikesh" class="w-full h-48 object-cover" data-stitch-original-src="0df3a15b2f834e92===../../images/pop_rishikesh.jpg">
+            <div class="p-md flex flex-col gap-sm">
+              <span class="inline-block self-start px-md py-xs rounded-full bg-violet-soft text-on-violet-soft font-label text-label-sm" data-design-text-token="label-sm">Spirituality</span>
+              <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Rishikesh, Uttarakhand</h3>
+              <a href="#culture" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 6: VISUAL JOURNEY THROUGH INDIAN CULTURE -->
+      <section id="culture" class="w-full px-page-margin-mobile py-section-mobile flex flex-col gap-lg">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Living Traditions</span>
+          <h2 class="font-headline text-headline-lg-mobile text-midnight" data-design-text-token="headline-lg-mobile">A Visual Journey Through Indian Culture</h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-md items-start">
+          <figure class="flex flex-col gap-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyLMohp4zu2oXE-nAFx6rwOWJonu5NwFQeGYYGvdzy0E0Vv2UWY0lfaJbbp3BRGCFw7dwxek7Ojq20EzXQkchhvDIDhuF0j9XAYCSoujAvaax7EAnG4vs9VZHDCENXH6uynIKU7XfiiBp0kkuzvNoQOS709Z9jze7lDOViiKV1jsxIF-zjt1U9SJ4kx7FN5n5hoPvvbeCMvKYp-9k5mbrh3rKo9Rhd8ktuCB_VzidEhV2u0ztO83VEac12" alt="Kathakali dancer" class="w-full h-52 rounded-t-arch rounded-b-sm object-cover border border-cream-border" data-stitch-original-src="096c5efa0ce07963===../../images/culture_kathakali.jpg">
+            <figcaption class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Kathakali classical theatre.</figcaption>
+          </figure>
+          <figure class="flex flex-col gap-xs pt-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxeuVyWXBI4sdcF2iNw9d5xoHBmtDZTfq38_GOINeBCBGA8m3-QU-INPFXpVvALgy4TVomzFDf7xxgy4OhkXJvoA9b-Qdhts6IaBhR13crVU7feq2Zh8_npxcHmytFWQ8YDI_R1tpaf5nAKdRI2F2CkEmOp6zSJaSe8wxiyjKuLKr0BHZtszbxjMm8CBDc3-FiH-Kf-4kNXyAVqsRHcqyjq92ar-mN6EPoRrYTzp2Pxl_7hs-_j8Sr" alt="Indian spices" class="w-full h-40 rounded-md object-cover border border-cream-border" data-stitch-original-src="aa6d3353e2966994===../../images/culture_spices.jpg">
+            <figcaption class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Heirloom spice markets.</figcaption>
+          </figure>
+          <figure class="flex flex-col gap-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgH9ekUNQJsNlqzujnV8SpTALlTDsgBUA2FRT2nAoFUxOuSy2FPG09bmFwrVX2PbS57DHdN76NR7IwV9zXkBbgmVgTVE-9xqiqsH8eIe-wzih2RHWko1qLdAslRdLozkSQkLylQtZTmygl1It-QdMcMrhscXIBv9_6ODDUMnfhUhe0_XnUygJKXXJyIr7BXh7oAoSFT_OoIWLNeGhx7756_YU5AJU6dWfWv9T9TSUmGfJKhAzFr_ni1A" alt="Banarasi handloom" class="w-full h-40 rounded-md object-cover border border-cream-border" data-stitch-original-src="a7671d7f373a8b51===../../images/culture_handloom.jpg">
+            <figcaption class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Banarasi silk looms.</figcaption>
+          </figure>
+          <figure class="flex flex-col gap-xs pt-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyUpmj0mng2rWG5UW5SMo0WF3SrCymloZOzBMLFCdDLVRSIDv6qNNuOWTLrCMsha1ahLSH9zXhhPWJEbrNFrar95z01ZnXnjLHHAWFnBYmZPIzipxNJPOYt_mhrnCCQ6xYnejXI93IptRB5muu8QCx38LXtJt2JYl_RdfhvdRA6t67qoRm3sHfl8DkGR3LbXmeeXEwTX-c26c7P3_N36HqaYQhoxU1nnfT6-fIn4w30QcaRCEhY0VA" alt="Diwali oil lamps" class="w-full h-40 rounded-md object-cover border border-cream-border" data-stitch-original-src="09fa45dadcb942c4===../../images/culture_diwali.jpg">
+            <figcaption class="font-body text-body-sm text-midnight-muted" data-design-text-token="body-sm">Diwali terracotta diyas.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SECTION 7: FOOTER IN MIDNIGHT -->
+    <footer class="w-full bg-midnight text-on-midnight px-page-margin-mobile py-2xl flex flex-col gap-xl border-t border-apricot/30">
+      <div class="flex flex-col gap-sm">
+        <span class="font-display text-headline-md text-warm-cream" data-design-text-token="headline-md">TravelBharat</span>
+        <p class="font-body text-body-sm text-cream-soft text-pretty" data-design-text-token="body-sm">
+          Explore India State by State—an editorial digital atlas celebrating regional architecture and living craft.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-lg">
+        <div class="flex flex-col gap-xs">
+          <h3 class="font-label text-label-sm uppercase text-apricot" data-design-text-token="label-sm">Navigation</h3>
+          <a href="#top" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Home</a>
+          <a href="#regions" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Explore India</a>
+          <a href="#featured" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Destinations</a>
+          <a href="#experiences" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Experiences</a>
+          <a href="#introduction" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">About</a>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <h3 class="font-label text-label-sm uppercase text-apricot" data-design-text-token="label-sm">Regions</h3>
+          <a href="#regions" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">North</a>
+          <a href="#regions" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">South</a>
+          <a href="#regions" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">East</a>
+          <a href="#regions" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">West</a>
+          <a href="#regions" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">Central</a>
+          <a href="#regions" class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">North-East</a>
+        </div>
+      </div>
+
+      <div class="pt-md border-t border-warm-cream/15 flex flex-col gap-xs">
+        <p class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">© 2026 TravelBharat. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const nav = document.getElementById('mobile-nav');
+    if (btn && nav) {
+      btn.addEventListener('click', () => {
+        const isHidden = nav.hasAttribute('hidden');
+        if (isHidden) {
+          nav.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded', 'true');
+        } else {
+          nav.setAttribute('hidden', '');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

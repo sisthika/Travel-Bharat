@@ -1,0 +1,564 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiences — TravelBharat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b32d67aa9e522e1f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FFF8EE',
+        'on-warm-cream': '#1E2A4A',
+        'cream-soft': '#F7F0E6',
+        'on-cream-soft': '#1E2A4A',
+        'cream-border': '#E8E2D8',
+        'midnight': '#1E2A4A',
+        'on-midnight': '#FFF8EE',
+        'midnight-muted': '#3A4667',
+        'violet': '#5E4B8B',
+        'on-violet': '#FFF8EE',
+        'violet-soft': '#F6EDFF',
+        'on-violet-soft': '#220C4C',
+        'coral': '#F48668',
+        'on-coral': '#1E2A4A',
+        'apricot': '#FFB563',
+        'on-apricot': '#1E2A4A',
+        'apricot-soft': '#FFEEE0',
+        'on-apricot-soft': '#2C1700',
+        'raspberry': '#C05780',
+        'on-raspberry': '#0E0E0E',
+        'raspberry-soft': '#FFECF0',
+        'on-raspberry-soft': '#3E001F',
+        'surface': '#FFF8EE',
+        'on-surface': '#1E2A4A',
+        'surface-container': '#F7F0E6',
+        'on-surface-variant': '#3A4667',
+        'outline': '#E8E2D8',
+        'primary': '#F48668',
+        'on-primary': '#1E2A4A',
+        'secondary': '#5E4B8B',
+        'on-secondary': '#FFF8EE',
+        'accent': '#FFB563',
+        'on-accent': '#1E2A4A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+        'section-mobile': '56px',
+        'page-margin': '80px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-zoom': '450ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-cream text-on-warm-cream font-body antialiased selection:bg-apricot selection:text-on-apricot">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- SHARED NAVIGATION BAR -->
+    <header class="w-full bg-midnight text-on-midnight border-b border-apricot/20">
+      <div class="max-w-7xl mx-auto px-page-margin py-lg flex items-center justify-between">
+        <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-apricot rounded-sm">
+          <svg class="w-7 h-7 text-apricot transition-transform duration-state-change group-hover:rotate-45" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M16 4 L20 16 L16 28 L12 16 Z" stroke="currentColor" stroke-width="1.2"></path>
+            <path d="M4 16 L16 12 L28 16 L16 20 Z" stroke="currentColor" stroke-width="1.2"></path>
+            <circle cx="16" cy="16" r="2.5" fill="currentColor"></circle>
+          </svg>
+          <span class="font-display text-headline-sm text-warm-cream" data-design-text-token="headline-sm">TravelBharat</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-xl">
+          <a href="../home-desktop/HomeDesktop.html" class="font-body text-label-lg text-warm-cream pb-xs border-b-2 border-transparent hover:border-apricot hover:text-apricot transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../explore-india/ExploreIndia.html" class="font-body text-label-lg text-warm-cream pb-xs border-b-2 border-transparent hover:border-apricot hover:text-apricot transition-colors duration-state-change" data-design-text-token="label-lg">Explore India</a>
+          <a href="../destination-hampi/DestinationHampi.html" class="font-body text-label-lg text-warm-cream pb-xs border-b-2 border-transparent hover:border-apricot hover:text-apricot transition-colors duration-state-change" data-design-text-token="label-lg">Destinations</a>
+          <a href="#top" class="font-body text-label-lg text-warm-cream pb-xs border-b-2 border-apricot transition-colors duration-state-change" data-design-text-token="label-lg">Experiences</a>
+          <a href="../about/About.html" class="font-body text-label-lg text-warm-cream pb-xs border-b-2 border-transparent hover:border-apricot hover:text-apricot transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+        </nav>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search experiences" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-warm-cream/40 bg-midnight/40 text-warm-cream transition-colors duration-state-change ease-state-change hover:bg-coral hover:text-on-coral hover:border-coral focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-apricot">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- EDITORIAL INTRO + SECTION ANCHORS -->
+      <section class="w-full max-w-7xl mx-auto px-page-margin pt-3xl pb-2xl flex flex-col gap-xl">
+        <div class="max-w-3xl flex flex-col gap-md">
+          <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Curated Ways to Travel</span>
+          <h1 class="font-display text-display-lg text-midnight text-balance" data-design-text-token="display-lg">
+            Experiences Across India
+          </h1>
+          <p class="font-body text-body-lg text-midnight-muted text-pretty" data-design-text-token="body-lg">
+            Follow a theme rather than a map—from carved Vijayanagara stone and silent Himalayan passes to monsoon backwaters and dawn river rituals.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-sm">
+          <a href="#heritage" class="inline-flex items-center gap-xs px-lg py-sm rounded-full bg-cream-soft border border-cream-border font-label text-label-lg text-midnight hover:border-coral hover:text-coral transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">temple_hindu</span>
+            Heritage
+          </a>
+          <a href="#nature" class="inline-flex items-center gap-xs px-lg py-sm rounded-full bg-cream-soft border border-cream-border font-label text-label-lg text-midnight hover:border-coral hover:text-coral transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forest</span>
+            Nature
+          </a>
+          <a href="#adventure" class="inline-flex items-center gap-xs px-lg py-sm rounded-full bg-cream-soft border border-cream-border font-label text-label-lg text-midnight hover:border-coral hover:text-coral transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">landscape</span>
+            Adventure
+          </a>
+          <a href="#spirituality" class="inline-flex items-center gap-xs px-lg py-sm rounded-full bg-cream-soft border border-cream-border font-label text-label-lg text-midnight hover:border-coral hover:text-coral transition-colors duration-state-change" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">self_improvement</span>
+            Spirituality
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 1: HERITAGE -->
+      <section id="heritage" class="w-full max-w-7xl mx-auto px-page-margin pb-section flex flex-col gap-xl" data-section="heritage">
+        <!-- Hero Banner -->
+        <div class="relative w-full min-h-[340px] rounded-md overflow-hidden border border-cream-border bg-midnight text-on-midnight flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFd_RspkUn1FVaXO-4J109j7U4bNlTAaEBZTKqZd0MNN1axo8_b_XoYOgpr_dSXcrilFo1fSOwg7TauFubSHk1SQL_JMEdrUyFMJAqELZ-YfpjOAfMlwKlNqOdkOTpDB0zShxgV-1hqxS5RT7rLT8cjps4X43AyLqV31KH1BS7zYSqvFxAPVaGGBmocZeVX_djAoEF-s2vKnHUSMJ5n2KPP_slsoKkLwv3qwPRuGLpLUyN22kP" alt="Carved stone arches of an Indian heritage monument" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="52be73d3182b3be3===../../images/cat_heritage.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-midnight/85 via-midnight/45 to-transparent" aria-hidden="true"></div>
+          <div class="relative z-10 p-2xl max-w-2xl flex flex-col gap-sm">
+            <span class="inline-block self-start px-md py-xs rounded-full bg-raspberry-soft text-on-raspberry-soft font-label text-label-sm uppercase" data-design-text-token="label-sm">01 · Heritage</span>
+            <h2 class="font-display text-display-lg text-warm-cream" data-design-text-token="display-lg">Heritage &amp; Living Stone</h2>
+            <p class="font-body text-body-md text-cream-soft text-pretty" data-design-text-token="body-md">
+              Centuries of royal citadels, shore temples, stepwells, and sandstone palaces carved by generations of master guilds.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filter Chip Row -->
+        <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Filter Heritage destinations">
+          <button type="button" onclick="filterSection(&#39;heritage&#39;, &#39;all&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-midnight text-on-midnight font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">All Heritage</button>
+          <button type="button" onclick="filterSection(&#39;heritage&#39;, &#39;temples&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-cream-soft border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Temple Towns</button>
+          <button type="button" onclick="filterSection(&#39;heritage&#39;, &#39;palaces&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-cream-soft border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Forts &amp; Palaces</button>
+          <button type="button" onclick="filterSection(&#39;heritage&#39;, &#39;unesco&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-cream-soft border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">UNESCO Sites</button>
+        </div>
+
+        <!-- Destination Card Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+          <article data-tags="temples unesco" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-cream-soft border border-cream-border overflow-hidden shadow-sm flex flex-col">
+            <div class="h-56 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4l4LgYQy_g-9DaF7tiUz2JbYOcuWh3mcm9hwUGf-PT9hAkCad7K52V-6hmWMSXVN9TNFjCVM02ulAbHbj8dQU3qi69c7H5aOgn5Rfb23ZdHqNe2k3Kk4Ddd3XsjTKJ4pRKSCQDm6a21Q93PZV-U0ovIPncl9PtxWKYRkY95TkvpljtYaaDlIgurKCnZgxtza_v-XCEYKKLWlZOG5JaMzkS1xUapi6boj0FEZeUTW9UvIo_Q" alt="Hampi stone chariot" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="6e4b2bd0a0d304fa===../../images/dest_hampi.jpg">
+            </div>
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Karnataka</span>
+                <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Hampi Ruins</h3>
+                <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Vijayanagara stone chariots and boulder-strewn temple complexes.</p>
+              </div>
+              <a href="../destination-hampi/DestinationHampi.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Hampi</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-tags="palaces unesco" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-cream-soft border border-cream-border overflow-hidden shadow-sm flex flex-col">
+            <div class="h-56 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBCz1Ktw06IFy5vHbVQF2qvjGuvzQaC4l8AWq8VEIDAvAUhyQOt1eomCqGrMR5MaUBrzr32oc2MoVHhIeDF90HDgicG647O1Vh66HzbsKVkXsBYIxxHQprPv05Al7PX1XHljx5tDgQxPsoVPQxiH4fZNxRrz2L_mJ0DZD8X2Jqao3tF7rkiGxe8ZTu7obDOxFOHO48PLtxZaAFr3E7rGK8RvV0We_4mVVaLtkKdAEbo4WkNQ" alt="Hawa Mahal in Jaipur" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="190a2f56e6f3d19e===../../images/pop_jaipur.jpg">
+            </div>
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Rajasthan</span>
+                <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Jaipur</h3>
+                <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Terracotta facades, astronomical observatories, and hilltop forts.</p>
+              </div>
+              <a href="../explore-india/ExploreIndia.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-tags="temples unesco" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-cream-soft border border-cream-border overflow-hidden shadow-sm flex flex-col">
+            <div class="h-56 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAub1YHSCQC4103gYX5hICJstnTktpbWiM7tFaBDgxYX_Son1YWRgXHnEU8306uKZmCP01DDBPj6j3JkUpw4zD8ZMntkW99yBnooJ6VfweDTT24iKwq-v4AWlDZUQ8neluS2fKzvNWiWJXrg7Gcd4cYM0naXVcPJyFg9tMb6drFCAbX39LUiOJh29Bva9TCO-bCC1d5Cx769-UUbohbui4Euw8DNWyKya9IkE0RFEQwEN5YyvaEULEaOmdgAqMYbw" alt="Shore Temple in Mahabalipuram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="b31aec90b7feac1c===../../images/tn_dest_mahabalipuram.jpg">
+            </div>
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Tamil Nadu</span>
+                <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Mahabalipuram</h3>
+                <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Seventh-century Pallava shore temples facing the Bay of Bengal.</p>
+              </div>
+              <a href="../state-tamil-nadu/StateTamilNadu.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2: NATURE -->
+      <section id="nature" class="w-full bg-apricot-soft py-section" data-section="nature">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-xl">
+          <div class="relative w-full min-h-[340px] rounded-md overflow-hidden border border-cream-border bg-midnight text-on-midnight flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmgSrpeWhvtvLICV9Iswa007ixchZDmQzqSb0n_2ErpzbQKu5lz5YQJth3VfW3JfIoewafaBj6M3ublRqdYqLEv02kV4MdR-D-7yh8h1IhHZKDyU4KtEOd3i-_X85ZQqjAInvPIrBUOhnUNyz5Rn7e_NUMBOo_QfQtXinLbA0vke-ZCn9Lyc8iAb64FwedruhxQXMbZPCKVUvM9PMtV4gpbEJgzVSng_cTomglU_xBoes4" alt="Misty green tea hills and forested valleys of India" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="10edbd4e36a408d1===../../images/cat_nature.jpg">
+            <div class="absolute inset-0 bg-gradient-to-r from-midnight/85 via-midnight/45 to-transparent" aria-hidden="true"></div>
+            <div class="relative z-10 p-2xl max-w-2xl flex flex-col gap-sm">
+              <span class="inline-block self-start px-md py-xs rounded-full bg-apricot-soft text-on-apricot-soft font-label text-label-sm uppercase" data-design-text-token="label-sm">02 · Nature</span>
+              <h2 class="font-display text-display-lg text-warm-cream" data-design-text-token="display-lg">Nature &amp; Wild Sanctuaries</h2>
+              <p class="font-body text-body-md text-cream-soft text-pretty" data-design-text-token="body-md">
+                Palm-lined backwater lagoons, misty Western Ghats, and living root bridges woven through monsoon rainforests.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Filter Nature destinations">
+            <button type="button" onclick="filterSection(&#39;nature&#39;, &#39;all&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-midnight text-on-midnight font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">All Nature</button>
+            <button type="button" onclick="filterSection(&#39;nature&#39;, &#39;backwaters&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-warm-cream border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Backwaters</button>
+            <button type="button" onclick="filterSection(&#39;nature&#39;, &#39;forests&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-warm-cream border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Rainforests</button>
+            <button type="button" onclick="filterSection(&#39;nature&#39;, &#39;wildlife&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-warm-cream border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Wildlife Reserves</button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+            <article data-tags="backwaters" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-warm-cream border border-cream-border overflow-hidden shadow-sm flex flex-col">
+              <div class="h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1CIoQ9XoBWN-faltyj3ATJ3vCnOfwRIh-e6vr5acSgb7LqDRzhBQPQ7eOYGBm27_4uBPN__XlZpf3ZvRBcTtzRAespgFXe_LqyhHf2_EBw4GH94cLu_ky1JHi9JbSlN-SKOfxrIn34nBtP0AKchvgrVHTxaNyC5MtLr8YxH6S7B3YKjao7qP1KnzJ6-3ebInXSzu18B-txGrQkiev7D9hZBmIjjctaAkhey68NRhR39R5OA" alt="Kerala backwaters houseboat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="7ca3c6a3c40bb8cc===../../images/dest_kerala.jpg">
+              </div>
+              <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+                <div class="flex flex-col gap-xs">
+                  <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Kerala</span>
+                  <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Alleppey Backwaters</h3>
+                  <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Still emerald canals, coconut groves, and wooden kettuvallam boats.</p>
+                </div>
+                <a href="../explore-india/ExploreIndia.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article data-tags="forests" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-warm-cream border border-cream-border overflow-hidden shadow-sm flex flex-col">
+              <div class="h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHcQjuR962BekpACmIwz0VaKl6VWWf6xcQSzoj0F8ruQnRH6gY9V-pkd4Cj08n0AFD1lkYYdJJQh2WmHOA_cqohRCUKONHP3GTCARmbpYck7gUvULBcqVcV4mgsIBIiJJdizXmJZ4f_-njfdHFvDbRd43xqyomwSJKvv-3lGonX3iwte91su0RWNdWajrg2ke2PUZsVTo2Rpbio1fVGs2eEIh8E-JZmjrjYIfPEgefFCvanzxuitn6waA" alt="Living root bridge in Meghalaya" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="1b4c8cdddb70aa08===../../images/dest_root_bridge.jpg">
+              </div>
+              <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+                <div class="flex flex-col gap-xs">
+                  <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Meghalaya</span>
+                  <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Nongriat Root Bridges</h3>
+                  <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Ancient fig-root crossings suspended above turquoise jungle pools.</p>
+                </div>
+                <a href="../explore-india/ExploreIndia.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article data-tags="wildlife forests" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-warm-cream border border-cream-border overflow-hidden shadow-sm flex flex-col">
+              <div class="h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRJN9DG_3yZhwA3A_AbpnI1dpacWKsgZ7GqAgPWkg8DYjE0CpoaoJWyGtVrnyU91-Q9t9zeA2pWStQbUKgQBp3qvR0qZjm-Ebgj5yG8RW8V2nNbLCh7r3__1cMPds-E0EsdY7dsF_vfUjL2PVryL5Lvl70b_DEXCDbYIEH8VPXxsxlRmvN1gTQNI1LYZxRKdRtBedf8dlORUmMvnDbtwpe_MXtvPric6xtbks9fJYzI5qA7jYjcmdykJoiHv8" alt="Mudumalai tiger reserve forest in Tamil Nadu" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="de1fe42b976a5f9d===../../images/tn_nature_mudumalai.jpg">
+              </div>
+              <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+                <div class="flex flex-col gap-xs">
+                  <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Tamil Nadu</span>
+                  <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Mudumalai Sanctuary</h3>
+                  <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Nilgiri biosphere bamboo forests home to Asian elephants and tigers.</p>
+                </div>
+                <a href="../state-tamil-nadu/StateTamilNadu.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: ADVENTURE -->
+      <section id="adventure" class="w-full max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-xl" data-section="adventure">
+        <div class="relative w-full min-h-[340px] rounded-md overflow-hidden border border-cream-border bg-midnight text-on-midnight flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrATk-3Ss1_1LZ0HzGznNamhix7mILxhy5Cvaj_HlOLyFhJEtIAAHC9K83AkhvotqJqCRbYrkiMCM3eWyjPiVUjHIRZDmS9jg6QKT0GkR_hFtJ_k0K6ptYyHiDqsOXbLnC9PGxn7H1yfs3cC6qcr2x8ZuobMe2T12sPgb99CUkmK8hJT8y5UoCYQAVlgig_XLq1mi87kIhuVzXgROW4cw110MTnvpvtCsJ2NmE8S4jJyN0Rxik3RZA" alt="High Himalayan mountain ridge trail" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="676e455658592630===../../images/cat_adventure.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-midnight/85 via-midnight/45 to-transparent" aria-hidden="true"></div>
+          <div class="relative z-10 p-2xl max-w-2xl flex flex-col gap-sm">
+            <span class="inline-block self-start px-md py-xs rounded-full bg-violet-soft text-on-violet-soft font-label text-label-sm uppercase" data-design-text-token="label-sm">03 · Adventure</span>
+            <h2 class="font-display text-display-lg text-warm-cream" data-design-text-token="display-lg">Adventure &amp; High Passes</h2>
+            <p class="font-body text-body-md text-cream-soft text-pretty" data-design-text-token="body-md">
+              Trans-Himalayan salt lakes, white-water rapids along the upper Ganga, and mist-wrapped shola ridge treks.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Filter Adventure destinations">
+          <button type="button" onclick="filterSection(&#39;adventure&#39;, &#39;all&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-midnight text-on-midnight font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">All Adventure</button>
+          <button type="button" onclick="filterSection(&#39;adventure&#39;, &#39;himalaya&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-cream-soft border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">High Altitude</button>
+          <button type="button" onclick="filterSection(&#39;adventure&#39;, &#39;rivers&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-cream-soft border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">River Rapids</button>
+          <button type="button" onclick="filterSection(&#39;adventure&#39;, &#39;trekking&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-cream-soft border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Ridge Trails</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+          <article data-tags="himalaya" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-cream-soft border border-cream-border overflow-hidden shadow-sm flex flex-col">
+            <div class="h-56 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ5dRMn3WOkkMFJghEGJbPeOodR7MemLGgfpwL_f0Ub7ZUoI7274u_lc3CoNsOAT07yNoS6t8hjeJNzUguHxAY1g7jpF0iwG-W3RBpgrvvpljV6ro8nysmdcd868KFQ4tBVUS_OVVToZOErzMzPhXn4jC6lotz4pAcY4gv5zEU3PZUNTyt4oqCICH7pEUMjEQSJI8cUThO1MzOLCqYTWE2pmgI1vSV6_lVA0R3zYTUuO8jamQ" alt="Pangong Tso lake in Ladakh" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="1c4724aede153f6c===../../images/dest_pangong.jpg">
+            </div>
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Ladakh</span>
+                <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Pangong Tso</h3>
+                <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">High-altitude glacial lake shifting from sapphire to deep indigo at 4,225 m.</p>
+              </div>
+              <a href="../explore-india/ExploreIndia.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-tags="rivers" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-cream-soft border border-cream-border overflow-hidden shadow-sm flex flex-col">
+            <div class="h-56 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrANSb0v8nOplYR0ERqVKdQN8mVQ3HrnpmbSBxupV_3LaC8FG_FIf1CKwbj6U-Vut62GyfwfI4xPFB1YuJ2EeSoqe2KmAObAI5AyxDsEt3gczm0Dau7JZmPKi3J6_tiXWUvR-0NWKL8I-r3Aa3bewtuX7tdORWkc7Y6sb49ncdFTujNz7XsVYDLaJaok9W1LOarGTNe1ZyUrvtXsNf-qwfgO8DfmpEqjw5BMfevDTZiWqKvsMXUfAw" alt="Rishikesh Ganga riverfront and foothills" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="0df3a15b2f834e92===../../images/pop_rishikesh.jpg">
+            </div>
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Uttarakhand</span>
+                <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Rishikesh</h3>
+                <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Turquoise Himalayan rapids, suspension bridges, and forest trails.</p>
+              </div>
+              <a href="../explore-india/ExploreIndia.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-tags="trekking" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-cream-soft border border-cream-border overflow-hidden shadow-sm flex flex-col">
+            <div class="h-56 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBl0iG_BVeNx1MPM1-vceXQBHlQKdYxNpgXy17jj_THcU_yp2lA6w2RDPjtgegGo5gSSZQClC68ctPGsnQLXjfHLm1VYYn46fmmcM_juTsOMpMji07mkKnHXko8EjLhZ-SlHkYP-EscSfGwTp6sj6otGDhpi5gDoX5MGki7mGAqf5fvISVy0y56tnI6mJ-ylqxSuQxFX_UGEGB0KVhs8QouD-0fFTibRL4tFXcYP9sDRDW8eRK1l5LEsRBnpw7xI90" alt="Kodaikanal shola hills and valleys" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="e7bafe8fbd344d40===../../images/tn_adventure_kodaikanal.jpg">
+            </div>
+            <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Tamil Nadu</span>
+                <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Kodaikanal</h3>
+                <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Palani Hills pine forests, cliffside walks, and misty valley treks.</p>
+              </div>
+              <a href="../state-tamil-nadu/StateTamilNadu.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4: SPIRITUALITY -->
+      <section id="spirituality" class="w-full bg-cream-soft border-t border-cream-border py-section" data-section="spirituality">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-xl">
+          <div class="relative w-full min-h-[340px] rounded-md overflow-hidden border border-cream-border bg-midnight text-on-midnight flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDowA6WD8SPuycwfzP2J9LP3yiBcx9zvaNeAvzqPeo0PDefcM_lfelVrWD_xvYfqnxF-yG7kfN0OZlBMoRu-sJ5nq16ESiBkJ7N03qZd_OQI0OJ68UqiqSHIst32Jj403-2NtuKgYmxBBC2QA5trkcqLYdcTe0RqgtGOOYIbggjUDVEEcHkN85D4bFn5ErWW8XkQz5m-4afzw0CSFSA7lDnUtsTTITAcQfB6FTW1yhXPOCB_pvLFo8Za4c" alt="Sacred lamps and temple bells at dusk in India" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="35fad59437bffca0===../../images/cat_spirituality.jpg">
+            <div class="absolute inset-0 bg-gradient-to-r from-midnight/85 via-midnight/45 to-transparent" aria-hidden="true"></div>
+            <div class="relative z-10 p-2xl max-w-2xl flex flex-col gap-sm">
+              <span class="inline-block self-start px-md py-xs rounded-full bg-apricot-soft text-on-apricot-soft font-label text-label-sm uppercase" data-design-text-token="label-sm">04 · Spirituality</span>
+              <h2 class="font-display text-display-lg text-warm-cream" data-design-text-token="display-lg">Sacred Journeys</h2>
+              <p class="font-body text-body-md text-cream-soft text-pretty" data-design-text-token="body-md">
+                Dawn riverfront prayers, island temple corridors, and contemplative heritage towns steeped in centuries of devotion.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Filter Spirituality destinations">
+            <button type="button" onclick="filterSection(&#39;spirituality&#39;, &#39;all&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-midnight text-on-midnight font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">All Sacred</button>
+            <button type="button" onclick="filterSection(&#39;spirituality&#39;, &#39;ghats&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-warm-cream border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Sacred Rivers</button>
+            <button type="button" onclick="filterSection(&#39;spirituality&#39;, &#39;pilgrimage&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-warm-cream border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Pilgrimage</button>
+            <button type="button" onclick="filterSection(&#39;spirituality&#39;, &#39;festivals&#39;, this)" class="chip-btn px-lg py-xs rounded-full bg-warm-cream border border-cream-border text-midnight font-label text-label-lg hover:border-coral transition-colors duration-state-change" data-design-text-token="label-lg">Living Rituals</button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+            <article data-tags="ghats festivals" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-warm-cream border border-cream-border overflow-hidden shadow-sm flex flex-col">
+              <div class="h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAah6PBRxmOMNFAZo5RkO2uFMFuC86783dZnHGJJsh2ksk8Hk2Sou-AzlYbL3dVx58Rex8rDAdGInfZflnt68qCcbLik6HLWJERVofdu8ZCRto20-zPtyDYqIomFLfa399ZF_yP3UrWVuQSfRk6b2_ALqqmLPmfLCjgnwUvxE3uocEH8pU4Urn99kYseIPKgvif9Kw8Awey_8poopHdLaf7Y9JYptxPhIks_ur7T9m2hhVXt3xmMA" alt="Varanasi ghats at dawn" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="9130b95b341bfed5===../../images/dest_varanasi.jpg">
+              </div>
+              <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+                <div class="flex flex-col gap-xs">
+                  <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Uttar Pradesh</span>
+                  <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Varanasi Ghats</h3>
+                  <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Sandstone riverfront steps illuminated by brass lamps at twilight.</p>
+                </div>
+                <a href="../explore-india/ExploreIndia.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article data-tags="pilgrimage" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-warm-cream border border-cream-border overflow-hidden shadow-sm flex flex-col">
+              <div class="h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCF2sNsGJ13bxjpNTwo2ladMSjr6AVtQsMzpam6pEkXQx_Rez87kDpwmdFaPstQZ_ILii7DQynBZ0o1KDk0EPugb48PjpH-L-wgOQdcpx-Hms1RCewfa0yYHl3GO-AAJGLRRbPZa1PjTqXUxuahGVAYIP1s_KsV9T-TzhYaLofcFFwKZAw6qs39EP-Rujb8vHCNUXyuOV_yran37s8lkBtqprwVoHiWp4cy0E45p71QfAkVcFycSGMljGCm5GaGR0fl" alt="Ramanathaswamy temple corridor in Rameswaram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="a9690f8dfef960f3===../../images/tn_spiritual_rameswaram.jpg">
+              </div>
+              <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+                <div class="flex flex-col gap-xs">
+                  <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Tamil Nadu</span>
+                  <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Rameswaram</h3>
+                  <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Polychrome pillared temple corridors on a tranquil coral island.</p>
+                </div>
+                <a href="../state-tamil-nadu/StateTamilNadu.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article data-tags="pilgrimage festivals" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-warm-cream border border-cream-border overflow-hidden shadow-sm flex flex-col">
+              <div class="h-56 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyUpmj0mng2rWG5UW5SMo0WF3SrCymloZOzBMLFCdDLVRSIDv6qNNuOWTLrCMsha1ahLSH9zXhhPWJEbrNFrar95z01ZnXnjLHHAWFnBYmZPIzipxNJPOYt_mhrnCCQ6xYnejXI93IptRB5muu8QCx38LXtJt2JYl_RdfhvdRA6t67qoRm3sHfl8DkGR3LbXmeeXEwTX-c26c7P3_N36HqaYQhoxU1nnfT6-fIn4w30QcaRCEhY0VA" alt="Clay diyas lit along temple steps" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom hover:scale-105" data-stitch-original-src="09fa45dadcb942c4===../../images/culture_diwali.jpg">
+              </div>
+              <div class="p-lg flex-1 flex flex-col justify-between gap-md">
+                <div class="flex flex-col gap-xs">
+                  <span class="font-label text-label-sm uppercase text-violet" data-design-text-token="label-sm">Punjab</span>
+                  <h3 class="font-headline text-headline-sm text-midnight" data-design-text-token="headline-sm">Amritsar</h3>
+                  <p class="font-body text-body-md text-midnight-muted text-pretty" data-design-text-token="body-md">Sacred sarovar reflections, kirtan hymns, and community langar.</p>
+                </div>
+                <a href="../explore-india/ExploreIndia.html" class="inline-flex items-center gap-xs font-label text-label-lg text-midnight hover:text-coral transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER IN MIDNIGHT -->
+    <footer class="w-full bg-midnight text-on-midnight border-t border-apricot/30">
+      <div class="max-w-7xl mx-auto px-page-margin py-3xl grid grid-cols-1 md:grid-cols-12 gap-xl">
+        <div class="md:col-span-5 flex flex-col gap-md">
+          <span class="font-display text-headline-md text-warm-cream" data-design-text-token="headline-md">TravelBharat</span>
+          <p class="font-body text-body-md text-cream-soft max-w-sm text-pretty" data-design-text-token="body-md">
+            Explore India State by State—an editorial digital atlas celebrating regional architecture, landscapes, and living craft.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-sm">
+          <h3 class="font-label text-label-sm uppercase text-apricot" data-design-text-token="label-sm">Navigation</h3>
+          <ul class="flex flex-col gap-xs">
+            <li><a href="../home-desktop/HomeDesktop.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">Home</a></li>
+            <li><a href="../explore-india/ExploreIndia.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">Explore India</a></li>
+            <li><a href="../destination-hampi/DestinationHampi.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">Destinations</a></li>
+            <li><a href="#top" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">Experiences</a></li>
+            <li><a href="../about/About.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">About</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-sm">
+          <h3 class="font-label text-label-sm uppercase text-apricot" data-design-text-token="label-sm">Regions</h3>
+          <ul class="grid grid-cols-2 gap-x-md gap-y-xs">
+            <li><a href="../explore-india/ExploreIndia.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">North India</a></li>
+            <li><a href="../explore-india/ExploreIndia.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">South India</a></li>
+            <li><a href="../explore-india/ExploreIndia.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">East India</a></li>
+            <li><a href="../explore-india/ExploreIndia.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">West India</a></li>
+            <li><a href="../explore-india/ExploreIndia.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">Central India</a></li>
+            <li><a href="../explore-india/ExploreIndia.html" class="font-body text-body-sm text-cream-soft hover:text-coral transition-colors duration-state-change" data-design-text-token="body-sm">North-East India</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-page-margin py-lg border-t border-warm-cream/15 flex items-center justify-between">
+        <p class="font-body text-body-sm text-cream-soft" data-design-text-token="body-sm">© 2026 TravelBharat. All rights reserved.</p>
+        <p class="font-body text-body-sm text-apricot" data-design-text-token="body-sm">28 States · 8 Union Territories</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function filterSection(sectionId, tag, btn) {
+      const section = document.querySelector(`[data-section="${sectionId}"]`);
+      const chips = section.querySelectorAll('.chip-btn');
+      chips.forEach((chip) => {
+        chip.classList.remove('bg-midnight', 'text-on-midnight');
+        chip.classList.add('bg-cream-soft', 'border', 'border-cream-border', 'text-midnight');
+      });
+      btn.classList.remove('bg-cream-soft', 'border', 'border-cream-border', 'text-midnight');
+      btn.classList.add('bg-midnight', 'text-on-midnight');
+
+      const cards = section.querySelectorAll('article[data-tags]');
+      cards.forEach((card) => {
+        const tags = card.getAttribute('data-tags').split(' ');
+        card.hidden = !(tag === 'all' || tags.includes(tag));
+      });
+    }
+  </script>
+
+
+</body></html>

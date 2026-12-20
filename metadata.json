@@ -1,0 +1,6 @@
+{
+  "name": "TravelBharat",
+  "description": "Explore India State by State — an editorial digital atlas covering 28 states and 8 union territories, curated destinations, themed experiences, and content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

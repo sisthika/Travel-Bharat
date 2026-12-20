@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors from TravelBharat design tokens */
+  --color-warm-cream: #FFF8EE;
+  --color-on-warm-cream: #1E2A4A;
+  --color-cream-soft: #F7F0E6;
+  --color-on-cream-soft: #1E2A4A;
+  --color-cream-border: #E8E2D8;
+  --color-midnight: #1E2A4A;
+  --color-on-midnight: #FFF8EE;
+  --color-midnight-muted: #3A4667;
+  --color-violet: #5E4B8B;
+  --color-on-violet: #FFF8EE;
+  --color-violet-soft: #F6EDFF;
+  --color-on-violet-soft: #220C4C;
+  --color-coral: #F48668;
+  --color-on-coral: #1E2A4A;
+  --color-apricot: #FFB563;
+  --color-on-apricot: #1E2A4A;
+  --color-apricot-soft: #FFEEE0;
+  --color-on-apricot-soft: #2C1700;
+  --color-raspberry: #C05780;
+  --color-on-raspberry: #0E0E0E;
+  --color-raspberry-soft: #FFECF0;
+  --color-on-raspberry-soft: #3E001F;
+  --color-surface: #FFF8EE;
+  --color-on-surface: #1E2A4A;
+  --color-surface-container: #F7F0E6;
+  --color-on-surface-variant: #3A4667;
+  --color-outline: #E8E2D8;
+  --color-primary: #F48668;
+  --color-on-primary: #1E2A4A;
+  --color-secondary: #5E4B8B;
+  --color-on-secondary: #FFF8EE;
+  --color-accent: #FFB563;
+  --color-on-accent: #1E2A4A;
+
+  /* Fonts */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "DM Sans", system-ui, sans-serif;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-arch: 9999px;
+
+  /* Motion */
+  --ease-state-change: ease-out;
+  --ease-image-zoom: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-warm-cream);
+    color: var(--color-on-warm-cream);
+    font-family: var(--font-body);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.map-region {
+  transition: opacity 200ms ease-out, transform 200ms ease-out;
+  cursor: pointer;
+}
+.map-region:hover {
+  opacity: 0.9;
+}
